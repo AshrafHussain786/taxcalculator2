@@ -1,0 +1,30 @@
+/* Tools page — grid of links to the standalone tools (from the original utility-tools plugin). */
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  padding: 40px;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+.tool-card {
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  padding: 30px 20px; background-color: #ffffff; border: 1px solid #ababab;
+  border-radius: 12px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-decoration: none; color: #333; font-size: 18px; font-weight: 500;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.entry-content .tool-card { text-decoration: underline; }
+.tool-card:hover {
+  transform: translateY(-5px); box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  background-color: #2ad3df; color: #333;
+}
+
+/* Tool search box */
+.tool-search { max-width: 600px; margin: 20px auto 0; padding: 0 40px; }
+.tool-search input {
+  width: 100%; min-height: 44px; padding: 8px 16px; border: 1px solid #ababab; border-radius: 22px;
+  font-size: 16px; background: #fff;
+}
+.tool-search input:focus { outline: none; border-color: var(--color-link); box-shadow: 0 0 0 2px rgba(4,107,210,.2); }
+.tool-empty { text-align: center; color: #64748b; margin: 10px 0 30px; }
+.tool-intro { text-align: center; color: #64748b; margin: 20px 20px 0; }

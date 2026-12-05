@@ -1,0 +1,13 @@
+/* Styles for the "merge-pdf-files" tool (moved out of the HTML page). */
+    body {font-family: Arial, sans-serif; background:#f5f5f5; padding: 2rem;}
+    .container {max-width: 650px; margin: 0 auto; background:#fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.1); padding: 2rem;}
+    h1 {font-size: 1.5rem; text-align:center; margin-bottom:1rem;}
+    input[type="file"] {display:block; width:100%; margin-bottom:1rem;}
+    ul {list-style:none; padding:0; margin:0 0 1rem 0; max-height:220px; overflow:auto; border:1px solid #ddd; border-radius:4px;}
+    li {display:flex; justify-content:space-between; align-items:center; font-size:0.9rem; padding:0.5rem 0.75rem; border-bottom:1px solid #eee;}
+    li:last-child {border-bottom:none;}
+    li button.remove {background:none; border:none; color:#c00; font-size:1rem; cursor:pointer;}
+    button.action {background:#0066cc; color:#fff; border:none; padding:0.75rem 1.5rem; font-size:1rem; border-radius:4px; cursor:pointer; width:100%;}
+    button.action:hover {background:#004b99;}
+    #status {margin-top:1rem; font-size:0.9rem;}
+  

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <title>PDF Merger</title>
+  <link rel="stylesheet" href="../css/tools/merge-pdf-files.css">
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/tool-topbar.css">
+</head>
+<body>
+<div class="tool-topbar">
+  <a class="tt-brand" href="../index.html"><img src="../images/logo-mark.svg" alt=""><span>Pak<span>Tax</span> Desk</span></a>
+  <nav><a class="tt-back" href="../tools.html">&larr; All Tools</a><a href="../disclaimer.html">Disclaimer</a><a href="../privacy-policy.html">Privacy</a></nav>
+</div>
+  <div class="container">
+    <h1>Merge PDF Files</h1>
+    <input type="file" id="pdfInput" accept="application/pdf" multiple />
+    <ul id="fileList"></ul>
+    <button class="action" id="mergeBtn">Merge PDFs</button>
+    <div id="status"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script src="../js/tools/merge-pdf-files.js"></script>
+</body>
+</html>

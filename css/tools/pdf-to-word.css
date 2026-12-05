@@ -1,0 +1,5 @@
+/* Styles for the "pdf-to-word" tool (moved out of the HTML page). */
+    .btn-disabled {
+      @apply bg-gray-400 cursor-not-allowed;
+    }
+  

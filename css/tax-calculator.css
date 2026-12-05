@@ -1,0 +1,196 @@
+/* Tax Calculator page — carried over from the original income-tax-calculator plugin. */
+/* Income Tax Calculator Stylesheet */
+#income-tax-calculator.itc-container {
+    max-width: 650px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 25px 20px;
+    border: 1px solid #0073aa;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#income-tax-calculator .itc-title {
+    color: #0073aa;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 22px;
+}
+
+#income-tax-calculator .itc-form {
+    text-align: left;
+}
+
+#income-tax-calculator .itc-form-group {
+    margin-bottom: 15px;
+}
+
+#income-tax-calculator .itc-label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #1d2327;
+}
+
+#income-tax-calculator .itc-select,
+#income-tax-calculator .itc-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+#income-tax-calculator .itc-btn-wrapper {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#income-tax-calculator .itc-submit-btn {
+    width: 100%;
+    max-width: 260px;
+    padding: 13px 28px;
+    background-color: #0073aa !important;
+    color: #ffffff !important;
+    border: 2px solid #005a87 !important;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    box-shadow: 0 3px 8px rgba(0, 115, 170, 0.25);
+    transition: all 0.25s ease;
+    display: inline-block;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+#income-tax-calculator .itc-submit-btn:hover {
+    background-color: #005a87 !important;
+    border-color: #004466 !important;
+    box-shadow: 0 4px 12px rgba(0, 90, 135, 0.35);
+}
+
+#income-tax-calculator .itc-submit-btn.itc-btn-calculated {
+    background-color: #008a20 !important;
+    border-color: #006b18 !important;
+    color: #ffffff !important;
+    box-shadow: 0 3px 10px rgba(0, 138, 32, 0.3);
+}
+
+#income-tax-calculator .itc-submit-btn.itc-btn-calculated:hover {
+    background-color: #00701a !important;
+    border-color: #005714 !important;
+}
+
+#income-tax-calculator .itc-output {
+    margin: 25px auto 0 auto;
+    background-color: #e7f3ff;
+    padding: 20px 15px;
+    border-radius: 6px;
+    border: 1px solid #b3d7ff;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#income-tax-calculator .itc-summary-title {
+    margin-top: 0;
+    color: #004085;
+    text-align: center;
+    font-size: 18px;
+}
+
+#income-tax-calculator .itc-note {
+    margin: 10px auto;
+    padding: 10px 14px;
+    background-color: #fff8e5;
+    border-left: 4px solid #ffba00;
+    font-size: 13px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+#income-tax-calculator .itc-summary-row {
+    margin: 6px 0;
+    text-align: center;
+    font-size: 15px;
+}
+
+#income-tax-calculator .itc-breakdown-section {
+    margin: 15px 0;
+    text-align: left;
+}
+
+#income-tax-calculator .itc-breakdown-title {
+    margin: 10px 0 8px 0;
+    color: #0073aa;
+    text-align: center;
+    font-size: 16px;
+}
+
+#income-tax-calculator .itc-table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+#income-tax-calculator table.itc-breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    background: #ffffff;
+    margin: 0 auto;
+    min-width: 320px;
+}
+
+#income-tax-calculator table.itc-breakdown-table thead,
+#income-tax-calculator table.itc-breakdown-table thead tr,
+#income-tax-calculator table.itc-breakdown-table thead th {
+    background: #0073aa !important;
+    background-color: #0073aa !important;
+    color: #ffffff !important;
+    border: 1px solid #005682 !important;
+    text-align: center !important;
+    padding: 10px 8px !important;
+    font-weight: bold !important;
+}
+
+#income-tax-calculator table.itc-breakdown-table tbody td {
+    background-color: #ffffff !important;
+    color: #333333 !important;
+    border: 1px solid #dddddd !important;
+    text-align: center !important;
+    padding: 8px !important;
+}
+
+#income-tax-calculator .itc-totals-section {
+    border-top: 2px dashed #b3d7ff;
+    margin-top: 15px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+#income-tax-calculator .itc-total-payable {
+    margin: 6px 0;
+    font-size: 16px;
+}
+
+#income-tax-calculator .itc-tax-highlight {
+    color: #d63638;
+    font-weight: bold;
+}
+
+#income-tax-calculator .itc-tax-red {
+    color: #d63638;
+}
+
+#income-tax-calculator .itc-net-green {
+    color: #008a20;
+    font-weight: bold;
+}

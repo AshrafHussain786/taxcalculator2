@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordPress Calculator</title>
+    <link rel="stylesheet" href="../css/tools/simple-calculator.css">
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/tool-topbar.css">
+</head>
+<body>
+<div class="tool-topbar">
+  <a class="tt-brand" href="../index.html"><img src="../images/logo-mark.svg" alt=""><span>Pak<span>Tax</span> Desk</span></a>
+  <nav><a class="tt-back" href="../tools.html">&larr; All Tools</a><a href="../disclaimer.html">Disclaimer</a><a href="../privacy-policy.html">Privacy</a></nav>
+</div>
+    <div class="calculator-container">
+        <div class="calculator-display">
+            <div class="calculator-screen" id="display">0</div>
+        </div>
+        
+        <div class="calculator-buttons">
+            <!-- First row -->
+            <button class="calculator-btn clear" onclick="clearCalculator()">Clear</button>
+            <button class="calculator-btn operation" onclick="inputOperation('/')">÷</button>
+            <button class="calculator-btn operation" onclick="inputOperation('*')">×</button>
+
+            <!-- Second row -->
+            <button class="calculator-btn" onclick="inputNumber(7)">7</button>
+            <button class="calculator-btn" onclick="inputNumber(8)">8</button>
+            <button class="calculator-btn" onclick="inputNumber(9)">9</button>
+            <button class="calculator-btn operation" onclick="inputOperation('-')">-</button>
+
+            <!-- Third row -->
+            <button class="calculator-btn" onclick="inputNumber(4)">4</button>
+            <button class="calculator-btn" onclick="inputNumber(5)">5</button>
+            <button class="calculator-btn" onclick="inputNumber(6)">6</button>
+            <button class="calculator-btn operation" onclick="inputOperation('+')">+</button>
+
+            <!-- Fourth row -->
+            <button class="calculator-btn" onclick="inputNumber(1)">1</button>
+            <button class="calculator-btn" onclick="inputNumber(2)">2</button>
+            <button class="calculator-btn" onclick="inputNumber(3)">3</button>
+            <button class="calculator-btn equals" onclick="calculate()" rowspan="2">=</button>
+
+            <!-- Fifth row -->
+            <button class="calculator-btn zero" onclick="inputNumber(0)">0</button>
+            <button class="calculator-btn" onclick="inputDecimal()">.</button>
+        </div>
+    </div>    
+    <script src="../js/tools/simple-calculator.js"></script>
+</body>
+</html>

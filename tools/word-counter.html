@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text Analyzer</title>
+<link rel="stylesheet" href="../css/tools/word-counter.css">
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/tool-topbar.css">
+</head>
+<body>
+<div class="tool-topbar">
+  <a class="tt-brand" href="../index.html"><img src="../images/logo-mark.svg" alt=""><span>Pak<span>Tax</span> Desk</span></a>
+  <nav><a class="tt-back" href="../tools.html">&larr; All Tools</a><a href="../disclaimer.html">Disclaimer</a><a href="../privacy-policy.html">Privacy</a></nav>
+</div>
+  <div class="container">
+    <h1>Word Counter</h1>
+    <p>Enter your text below:</p>
+    <textarea id="inputText" placeholder="Type your text here..."></textarea>
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>Statistic</th>
+          <th>Count</th>
+        </tr>
+        <tr>
+          <td>Total words</td>
+          <td id="totalWords">0</td>
+        </tr>
+        <tr>
+          <td>Total characters (with spaces)</td>
+          <td id="totalCharsWithSpaces">0</td>
+        </tr>
+        <tr>
+          <td>Total characters (without spaces)</td>
+          <td id="totalCharsWithoutSpaces">0</td>
+        </tr>
+        <tr>
+          <td>Total sentences</td>
+          <td id="totalSentences">0</td>
+        </tr>
+        <tr>
+          <td>Total paragraphs</td>
+          <td id="totalParagraphs">0</td>
+        </tr>
+        <tr>
+          <td>Avg. words per sentence</td>
+          <td id="wordDensity">0</td>
+        </tr>
+        <tr>
+          <td>Top 5 Word Density</td>
+          <td id="topWordDensity"></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <script src="../js/tools/word-counter.js"></script>
+</body>
+</html>

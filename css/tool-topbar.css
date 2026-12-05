@@ -1,0 +1,17 @@
+/* tool-topbar.css — slim site bar shown at the top of every standalone tool page */
+html { padding-top: 52px; scroll-padding-top: 52px; }
+.tool-topbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 99999; height: 52px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 0 16px; background: #fff; border-bottom: 1px solid #d1d5db;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; font-size: 14px;
+}
+.tool-topbar a { text-decoration: none; color: #334155; white-space: nowrap; }
+.tool-topbar a:hover { color: #045cb4; }
+.tool-topbar .tt-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; color: #1e293b; }
+.tool-topbar .tt-brand img { width: 30px; height: 30px; display: block; }
+.tool-topbar .tt-brand span span { color: #046bd2; }
+.tool-topbar nav { display: flex; gap: 16px; align-items: center; }
+.tool-topbar .tt-back { font-weight: 600; color: #046bd2; }
+@media (max-width: 560px) { .tool-topbar nav a:not(.tt-back) { display: none; } }
+@media print { .tool-topbar { display: none; } html { padding-top: 0; } }

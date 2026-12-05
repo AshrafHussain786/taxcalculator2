@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR Code Generator</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/tool-topbar.css">
+</head>
+<body>
+<div class="tool-topbar">
+  <a class="tt-brand" href="../index.html"><img src="../images/logo-mark.svg" alt=""><span>Pak<span>Tax</span> Desk</span></a>
+  <nav><a class="tt-back" href="../tools.html">&larr; All Tools</a><a href="../disclaimer.html">Disclaimer</a><a href="../privacy-policy.html">Privacy</a></nav>
+</div>
+  <h1>QR Code Generator</h1>
+  <input type="text" id="qrInput" placeholder="Enter text or URL">
+  <button onclick="generateQR()">Generate QR Code</button>
+  <div id="qrcode"></div>
+  <script src="../js/tools/qr-code-generator.js"></script>
+</body>
+</html>

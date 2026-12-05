@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF to HTML</title>
+   
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.1/dist/flowbite.min.js"></script>
+      <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/tool-topbar.css">
+</head>
+  <body class="bg-white min-h-screen flex flex-col justify-center items-center p-6">
+<div class="tool-topbar">
+  <a class="tt-brand" href="../index.html"><img src="../images/logo-mark.svg" alt=""><span>Pak<span>Tax</span> Desk</span></a>
+  <nav><a class="tt-back" href="../tools.html">&larr; All Tools</a><a href="../disclaimer.html">Disclaimer</a><a href="../privacy-policy.html">Privacy</a></nav>
+</div>
+    <div class="w-full max-w-2xl text-center">
+      <h1 class="text-3xl font-bold text-gray-800">PDF to HTML Converter</h1>
+      <p class="text-gray-600 mt-4">
+        Convert your PDF documents into HTML format while preserving the
+        original layout, images, and text.
+      </p>
+
+      <div class="mt-6 flex flex-col items-center gap-4">
+        <label
+          for="pdfFile"
+          class="px-6 py-3 bg-black text-white rounded-full cursor-pointer"
+        >
+          Select File
+        </label>
+        <input type="file" id="pdfFile" accept="application/pdf" class="hidden" />
+
+        <button
+          class="px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700"
+          onclick="convertPDF()"
+        >
+          Convert PDF to HTML
+        </button>
+        <button
+          class="px-6 py-3 bg-green-600 text-white rounded-md hover:bg-green-700"
+          onclick="downloadHTML()"
+        >
+          Download HTML
+        </button>
+      </div>
+    </div>
+
+    <div id="htmlContent" contenteditable="true" class="w-full max-w-3xl bg-gray-100 p-6 mt-6 rounded-md"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
+    <script src="../js/tools/pdf-to-html.js"></script>
+  </body>
+</html>

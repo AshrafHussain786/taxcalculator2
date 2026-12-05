@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Date Duration Calculator</title>
+<link rel="stylesheet" href="../css/tools/age-calculator.css">
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/tool-topbar.css">
+</head>
+<body>
+<div class="tool-topbar">
+  <a class="tt-brand" href="../index.html"><img src="../images/logo-mark.svg" alt=""><span>Pak<span>Tax</span> Desk</span></a>
+  <nav><a class="tt-back" href="../tools.html">&larr; All Tools</a><a href="../disclaimer.html">Disclaimer</a><a href="../privacy-policy.html">Privacy</a></nav>
+</div>
+  <div class="container">
+    <h1>Date Duration Calculator</h1>
+    <label for="startDate">Select start date:</label>
+    <input type="date" id="startDate">
+    <label for="endDate">Select end date:</label>
+    <input type="date" id="endDate">
+    <button id="calculateBtn">Calculate Duration</button>
+    <div id="result">
+      <table id="resultTable">
+        <tr>
+          <th>Duration Type</th>
+          <th>Duration</th>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <script src="../js/tools/age-calculator.js"></script>
+</body>
+</html>

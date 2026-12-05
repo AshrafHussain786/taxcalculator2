@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset='UTF-8'>
+<title>JPG to PDF Converter</title>
+<link rel="stylesheet" href="../css/tools/jpg-to-pdf.css">
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/tool-topbar.css">
+</head>
+<body>
+<div class="tool-topbar">
+  <a class="tt-brand" href="../index.html"><img src="../images/logo-mark.svg" alt=""><span>Pak<span>Tax</span> Desk</span></a>
+  <nav><a class="tt-back" href="../tools.html">&larr; All Tools</a><a href="../disclaimer.html">Disclaimer</a><a href="../privacy-policy.html">Privacy</a></nav>
+</div>
+<div class='container'>
+<h1>JPG to PDF Converter</h1>
+<input type='file' id='imageInput' accept='image/jpeg' multiple>
+<button id='convertBtn'>Convert to PDF</button>
+<div id='preview'></div>
+</div>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'></script>
+<script src="../js/tools/jpg-to-pdf.js"></script>
+</body>
+</html>
